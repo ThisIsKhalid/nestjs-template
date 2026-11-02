@@ -1,5 +1,5 @@
 {
-  "name": "ecommerce-backend",
+  "name": "broker-backend",
   "version": "0.0.1",
   "description": "",
   "author": "",
@@ -48,9 +48,11 @@
     "compression": "^1.8.2",
     "cookie-parser": "^1.4.7",
     "csv-parse": "^7.0.3",
+    "dotenv": "^8.2.0",
     "helmet": "^8.3.0",
     "ioredis": "^6.0.0",
     "nestjs-pino": "^5.2.0",
+    "node-fetch": "^3.3.2",
     "nodemailer": "^10.0.10",
     "passport": "^0.7.0",
     "passport-jwt": "^4.0.1",
